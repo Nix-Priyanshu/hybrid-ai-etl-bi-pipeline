@@ -2,6 +2,8 @@
 
 An end-to-end, local-first automated data engineering, business intelligence, and agentic AI platform. This system ingests live market telemetry into a relational SQLite database, compiles formatted corporate Excel deliverables, powers a live-refreshing Power BI DAX dashboard, and enables natural-language querying via a dual-LLM **LangGraph** router in Streamlit.
 
+<img width="3292" height="3408" alt="nix-priyanshu-hybrid-ai-etl-bi-pipeline-diagram" src="https://github.com/user-attachments/assets/b73b9914-260d-4ee1-a2fb-42bd9dd64694" />
+
 ---
 
 ## 🏗️ System Architecture
